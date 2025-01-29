@@ -52,35 +52,37 @@ Employee — это внутренний сервис для работы с д�
 
 Данные хранятся в таблице `employee.persons`.
 
-Пример объекта `person`
-{`
-  `"Guid": "123e4567-e89b-12d3-a456-426614174000",`
-  `"FullName": {`
-    `"FirstName": "Иван",`
-    `"LastName": "Иванов",`
-    `"MiddleName": "Иванович"`
-  `},`
-  `"InnFl": "123456789012",`
-  `"Gender": "Male",`
-  `"Citizenship": "Россия",`
-  `"BirthDate": "1990-01-01",`
-  `"BirthPlace": "Москва",`
-  `"Phone": "+79991234567",`
-  `"Email": "ivanov@example.com",`
-  `"RegistrationAddress": {`
-    `"Country": "Россия",`
-    `"City": "Москва",`
-    `"Street": "Ленина",`
-    `"House": "10",`
-    `"Apartment": "5"`
-  `},`
-  `"IdentityCard": {`
-    `"Type": "Passport",`
-    `"Number": "1234 567890",`
-    `"IssueDate": "2010-01-01"`
-  `},`
-  `"ForeignAddress": "USA, New York"`
-`}
+#### Пример объекта `Person`:
+```json
+{
+  "Guid": "123e4567-e89b-12d3-a456-426614174000",
+  "FullName": {
+    "FirstName": "Иван",
+    "LastName": "Иванов",
+    "MiddleName": "Иванович"
+  },
+  "InnFl": "123456789012",
+  "Gender": "Male",
+  "Citizenship": "Россия",
+  "BirthDate": "1990-01-01",
+  "BirthPlace": "Москва",
+  "Phone": "+79991234567",
+  "Email": "ivanov@example.com",
+  "RegistrationAddress": {
+    "Country": "Россия",
+    "City": "Москва",
+    "Street": "Ленина",
+    "House": "10",
+    "Apartment": "5"
+  },
+  "IdentityCard": {
+    "Type": "Passport",
+    "Number": "1234 567890",
+    "IssueDate": "2010-01-01"
+  },
+  "ForeignAddress": "USA, New York"
+}
+```
 ---
 
 ### Должность (Position)
